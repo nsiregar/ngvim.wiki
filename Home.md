@@ -1,1 +1,1 @@
-Welcome to the ngvim wiki!
+- [Fabulous Keymappings](https://github.com/nsiregar/ngvim/wiki/Keymap)
